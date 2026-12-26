@@ -1,5 +1,5 @@
 {% set name = "face_recognition" %}
-{% set version = "1.3.0" %}
+{% set version = "1.4.4" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,10 +7,10 @@ package:
 
 source:
   url: "https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz"
-  sha256: 5e5efdd1686aa566af0d3cc1313b131e4b197657a8ffd03669e6d3fad92705ec
+  sha256: 6155a6cfa8c6dd4b068586f307252fe3c09abf33860c458f489f53d41aac530d
 
 build:
-  number: 2
+  number: 0
   noarch: python
   entry_points:
     - face_recognition=face_recognition.face_recognition_cli:main
